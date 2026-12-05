@@ -19,10 +19,8 @@ Here are some ideas to get you started:
 
 ![hudson-fleet tokens](https://gist.githubusercontent.com/hava12/1d866809d01d2574030c1a2243dd7dd7/raw/hudson-fleet-tokens.svg)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hava12&layout=compact)
-
 ### Digital Garden
-https://digital-garden-rouge-three.vercel.app
+- [Digital Garden](https://digital-garden-rouge-three.vercel.app)
 
 ### Projects
 - [paper-zombie-run](https://paper-run.hava0682.workers.dev)
