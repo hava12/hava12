@@ -1,6 +1,6 @@
 ## 백엔드 엔지니어 조동엽의 GitHub 입니다.
 ### About Me
-- ![About Me](https://objectstorage.ap-osaka-1.oraclecloud.com/n/axwqnidd1on7/b/about-me/o/index.html)
+- https://objectstorage.ap-osaka-1.oraclecloud.com/n/axwqnidd1on7/b/about-me/o/index.html
 
 <!--
 **hava12/hava12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
